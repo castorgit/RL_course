@@ -44,6 +44,7 @@ All examples are implemented using:
 | `031` | DDQN — Double Deep Q-Network |
 | `032` | D3QN — Dueling Q-Network |
 | `033` | PER — Prioritized Experience Replay |
+| `039` | RAINBOW- All six improvements |
 
 ---
 
