@@ -98,6 +98,7 @@ All examples are implemented using:
 | `300` | Imitation Learning |  |  |
 | `500` | new environments |  |  |
 | `600` | Optimization with RL | (Bello,Bengio 2017) |  |
+| `700` |RL for LLM | (Bai, Training an LLM with RL) | 2020  |
 
 ---
 
